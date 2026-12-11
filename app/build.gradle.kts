@@ -12,8 +12,8 @@ android {
         applicationId = "com.example.snappah"
         minSdk = 26
         targetSdk = 36
-        versionCode = 261027
-        versionName = "26.10.27"
+        versionCode = 261028
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
